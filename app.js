@@ -1,0 +1,3 @@
+document.querySelector(".menu-toggle")?.addEventListener("click",()=>document.querySelector(".topbar")?.classList.toggle("menu-open"));
+document.querySelectorAll("[data-copy]").forEach(button=>button.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(button.dataset.copy);button.textContent="COPIED";}catch(e){button.textContent="SELECT CODE";}}));
+document.querySelectorAll(".burst,.btn,.mini-btn").forEach(button=>button.addEventListener("pointerdown",event=>{const rect=button.getBoundingClientRect();const x=event.clientX-rect.left,y=event.clientY-rect.top;const burst=document.createElement("span");burst.className="click-burst";burst.style.left=x+"px";burst.style.top=y+"px";button.appendChild(burst);setTimeout(()=>burst.remove(),650);}));
