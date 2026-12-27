@@ -297,17 +297,8 @@ app.get("/apply", (req, res) => {
       CN TikTok
       <small>
         Format CN akan menggunakan awalan ⵢv di depan nama kau
+        (salin text ni untuk ambil cn) 
       </small>
-
-      <div class="cn-input-wrap">
-        <span class="cn-prefix">ⵢv</span>
-        <input
-          name="cn_tiktok"
-          placeholder="nama"
-          maxlength="70"
-          required>
-      </div>
-    </label>
 
     <label>
       SS TikTok
